@@ -289,12 +289,12 @@ export const ChainMap: Record<
       currency: 'ETH',
       icon: IconSepolia,
       explorerUrl: 'https://sepolia.etherscan.io',
-      rpcUrl: 'https://sepolia.drpc.org',
+      rpcUrl: 'https://ethereum-sepolia-rpc.publicnode.com',
       rpcUrlsForAddNetwork: [
         'https://rpc2.sepolia.org',
         'https://rpc.sepolia.org',
         'https://1rpc.io/sepolia',
-        'https://sepolia.drpc.org',
+        'https://ethereum-sepolia-rpc.publicnode.com',
         'https://endpoints.omniatech.io/v1/eth/sepolia/public',
       ],
       nativeCurrency: {
