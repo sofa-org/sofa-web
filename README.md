@@ -14,8 +14,7 @@ Visit [pnpm install](https://pnpm.io/cli/install) to learn more
 
 ### Env
 
-> pnpm@7
-> node@16
+Use pnpm 10 and Node.js 20 or later.
 
 Create an apps/dapp/.env.local file:
 
