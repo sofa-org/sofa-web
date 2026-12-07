@@ -125,6 +125,6 @@ export default defineConfig(({ mode }) => ({
     include: ['**/*.min.js'],
   },
   define: {
-    'process.env': { ...process.env, VERSION },
+    'process.env.VERSION': JSON.stringify(VERSION),
   },
 }));
