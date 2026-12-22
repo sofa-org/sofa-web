@@ -35,8 +35,12 @@ describe.concurrent('amountFormatter', () => {
 
 describe.concurrent('roundWith', () => {
   test('rounds number correctly based on tickSize and roundType', () => {
-    expect(roundWith(123.4567, '0.05', '0.05', undefined, 'upper')).toBe(123.5);
-    expect(roundWith('123.4567', 0.01, 0.01, undefined, 'lower')).toBe(123.45);
+    expect(roundWith(123.4567, '0.05', '0.05', undefined, 'upper')).toBe(
+      '123.5',
+    );
+    expect(roundWith('123.4567', 0.01, 0.01, undefined, 'lower')).toBe(
+      '123.45',
+    );
     expect(roundWith(undefined, 0.1)).toBeUndefined();
   });
 });
